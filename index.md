@@ -1,9 +1,8 @@
-# Steak sounds yummmy
+# How to *Cook* put simply
 
-## My *favorite* steak [link](youtube.com)
+## Why you think you cant cook
 
-> Thyme
-> Butter
-> Salt and Pepper
-> New York Steak
+## Why you can cook
+
+## What to do next
 
