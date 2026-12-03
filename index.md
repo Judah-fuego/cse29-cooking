@@ -11,27 +11,16 @@
 - You burned toast **once** in 2019 and never recovered.
 - Recipes say things like *"season to taste"* and you're like... whose taste??
 - You think a "pinch" is a unit of measurement you were supposed to learn in school.
-- Your smoke alarm knows you by name.
-
----
 
 ## Why you <ins>can</ins> cook
 
 Cooking is really just **three things**:
 
-1. **Heat** – put food near something hot.
-2. **Salt** – add some. Then a little more. *Probably* not the whole thing.
+1. **Heat** – put food on the stove or in an oven or outside.
+2. **Salt** – add some. Then a little more. Then some more. You probably good at this point tho
 3. **Time** – wait until it looks like the picture.
 
-That's it. That's the whole secret.
-
-| Skill level | What you can make |
-|-------------|-------------------|
-| 🥚 Beginner | Scrambled eggs |
-| 🍝 Intermediate | Pasta that isn't stuck together |
-| 👨‍🍳 Expert | Pasta that isn't stuck together *and* a sauce |
-
----
+That's it.e
 
 ## What to do next
 
