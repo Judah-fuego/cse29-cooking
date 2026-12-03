@@ -1,6 +1,6 @@
 # How to *Cook* put simply
 
-![Remi the chef](remi.webp "Psst... I'm the one actually cooking. Don't tell anyone. 🐀")
+![Remi the chef](remi.webp "Psst... I'm a rat. ")
 
 > "Anyone can cook." — a very wise rat
 
