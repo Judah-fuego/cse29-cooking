@@ -20,7 +20,7 @@ Cooking is really just **three things**:
 2. **Salt** – add some. Then a little more. Then some more. You probably good at this point tho
 3. **Time** – wait until it looks like the picture.
 
-That's it.e
+That's it.
 
 ## What to do next
 
